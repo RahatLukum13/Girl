@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/student/Documents/Unreal Projects/MyProject7/Content/Root/Materials/M_ExampleLit.uasset",
+				"C:/Users/student/Documents/Unreal Projects/MyProject7/Content/Untitled.umap",
+				"C:/Users/student/Documents/Unreal Projects/MyProject7/Content/Root/Maps/ShadersTest/Girl/B_Girl.uasset",
+				"C:/Users/student/Documents/Unreal Projects/MyProject7/Content/Root/Maps/ShadersTest/Girl/Materials/Cloth/M_Coth.uasset",
+				"C:/Users/student/Documents/Unreal Projects/MyProject7/Content/Root/Materials/Solid.uasset"
+			]
+		}
+	]
+}
